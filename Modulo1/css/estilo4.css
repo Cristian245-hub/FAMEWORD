@@ -1,0 +1,16 @@
+.columnas {
+    display: flex;
+    gap: 20px;
+}
+
+.columna {
+    background-color: yellow;
+    padding: 20px;
+    width: 50%;
+    text-align: center;
+}
+
+.columna img {
+    width: 100%;
+    max-width: 250px;
+}
